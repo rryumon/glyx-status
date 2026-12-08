@@ -19,10 +19,6 @@ sites:
     expectedStatusCodes:
       - 200
 
-  - name: Тест тривоги (тимчасово)
-    url: https://down-test.invalid/
-    maxResponseTime: 5000
-
 workflowSchedule:
   uptime: "*/5 * * * *"
 
