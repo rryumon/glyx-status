@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 388,
-    "timeDay": 388,
-    "timeWeek": 388,
-    "timeMonth": 388,
-    "timeYear": 388,
+    "time": 1045,
+    "timeDay": 1045,
+    "timeWeek": 1045,
+    "timeMonth": 1045,
+    "timeYear": 1045,
     "dailyMinutesDown": {}
   },
   {
@@ -23,38 +23,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/urumrroviztquyzbedic.supabase.co.ico",
     "slug": "vhid-i-dani-supabase",
     "status": "up",
-    "uptime": "95.56%",
-    "uptimeDay": "95.56%",
-    "uptimeWeek": "95.56%",
-    "uptimeMonth": "95.56%",
-    "uptimeYear": "95.56%",
-    "time": 515,
-    "timeDay": 515,
-    "timeWeek": 515,
-    "timeMonth": 515,
-    "timeYear": 515,
+    "uptime": "95.63%",
+    "uptimeDay": "95.63%",
+    "uptimeWeek": "95.63%",
+    "uptimeMonth": "95.63%",
+    "uptimeYear": "95.63%",
+    "time": 558,
+    "timeDay": 558,
+    "timeWeek": 558,
+    "timeMonth": 558,
+    "timeYear": 558,
     "dailyMinutesDown": {
       "2026-12-08": 2
-    }
-  },
-  {
-    "name": "Тест тривоги (тимчасово)",
-    "url": "https://down-test.invalid/",
-    "icon": "https://icons.duckduckgo.com/ip3/down-test.invalid.ico",
-    "slug": "test-trivogi-timchasovo",
-    "status": "down",
-    "uptime": "60.52%",
-    "uptimeDay": "60.52%",
-    "uptimeWeek": "60.52%",
-    "uptimeMonth": "60.52%",
-    "uptimeYear": "60.52%",
-    "time": 0,
-    "timeDay": 0,
-    "timeWeek": 0,
-    "timeMonth": 0,
-    "timeYear": 0,
-    "dailyMinutesDown": {
-      "2026-12-08": 0
     }
   }
 ]
