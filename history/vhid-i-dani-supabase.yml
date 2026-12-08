@@ -1,7 +1,7 @@
 url: https://urumrroviztquyzbedic.supabase.co/auth/v1/health
-status: down
-code: 401
-responseTime: 49
-lastUpdated: 2026-12-08T18:24:18.004Z
+status: up
+code: 200
+responseTime: 825
+lastUpdated: 2026-12-08T18:26:37.956Z
 startTime: 2026-12-08T18:24:05.670Z
 generator: Upptime <https://github.com/upptime/upptime>
